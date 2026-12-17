@@ -73,3 +73,24 @@ On-screen cards:
 
 Shoot at the whiteboard, hand moving at frame 1. `beats.py` flags beat 8 as
 long. The whiteboard is the fix, because the frame changes as each line goes up.
+
+### Tuesday caption (linted READY, human 77.1 PASS)
+
+This is the post that gives away the command-word PDF. People comment STUDY,
+and you send the sheet with `drafts/dm-study-keyword.md`.
+
+```
+Most Year 12s don't lose marks on content. They lose them on wording.
+
+"Explain" wants cause, then mechanism, then effect, linked with "so". Write one line and it's 1 mark out of 3, even if your chem is right.
+
+I made a one-page sheet of every VCE command word and what each one actually wants: explain, justify, compare, evaluate, show that, hence, and the rest.
+
+Comment STUDY and I'll send it to you. Free.
+
+#vce #vcechemistry #year12 #vcetutor #studytips
+```
+
+## Saturday
+
+Script, cards, caption and BOX DM: `drafts/reel-boxing-day.md`.
