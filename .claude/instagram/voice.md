@@ -85,7 +85,7 @@ then, every proof post comes back with a placeholder.
 
 - **My keyword CTA:** `STUDY` for tutoring, `BOX` for boxing
   (Lou to confirm both)
-- **What the keyword sends them:** `{{e.g. a free VCE exam-technique checklist /
-  a free first boxing session}}`
+- **What the keyword sends them:** STUDY sends the one-page VCE command-word
+  sheet (`lead-magnets/vce-command-words.pdf`). BOX sends `{{e.g. a free first boxing session}}`
 - **Where my link goes:** https://accettacombatandacademics.com.au
 - **Booking link for DMs:** https://calendly.com/louis-accetta

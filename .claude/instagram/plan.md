@@ -36,9 +36,8 @@ two of the same type back to back.
 ## Placeholders Lou needs to fill before Wednesday
 
 - `{{N}}` real head-start spots and the times they run
-- What the `STUDY` keyword sends. The script promises a "command-word list",
-  so either make one (a one-page PDF of VCE command words like explain,
-  describe, justify and evaluate, with what each needs) or change the line
+- ~~What the `STUDY` keyword sends~~ Done: `lead-magnets/vce-command-words.pdf`.
+  Have it saved on your phone to send in DMs.
 - The engagement list handles
 
 ## Tuesday, ready to shoot
