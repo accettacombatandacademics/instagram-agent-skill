@@ -13,7 +13,7 @@ WEEK OF DEC 21
 MON 21   engage only  (20 min, list below)
 TUE 22   7:00pm   REEL      TEACH    #3  Nobody Tells You   - VCE Chem: you lose marks on wording, not content
                                          (catalyst question, 1 mark vs 3 marks). SCRIPT WRITTEN, see below.
-WED 23   7:30pm   CAROUSEL  OFFER    /ig-promo              - Unit 3/4 summer head start, {{N}} spots, comment STUDY
+WED 23   7:30pm   CAROUSEL  OFFER    /ig-promo              - Unit 3/4 summer head start, 20 spots, comment STUDY
 THU 24   stories only, Christmas Eve. No feed post. One frame, a "what are you studying over summer?" question box
 FRI 25   -  Christmas
 SAT 26   10:00am  REEL      OPINION  #12 The Objection      - "I'm not fit enough to start boxing." Good. Start anyway.
@@ -35,7 +35,8 @@ two of the same type back to back.
 
 ## Placeholders Lou needs to fill before Wednesday
 
-- `{{N}}` real head-start spots and the times they run
+- ~~Spot count~~ 20 spots. Still need: start date, times, and 1:1, group or both
+- Carousel copy: `drafts/carousel-head-start.md`. DMs: `drafts/dm-study-keyword.md`
 - ~~What the `STUDY` keyword sends~~ Done: `lead-magnets/vce-command-words.pdf`.
   Have it saved on your phone to send in DMs.
 - The engagement list handles
