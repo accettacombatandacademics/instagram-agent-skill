@@ -2,7 +2,7 @@
 
 > A fork of [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill),
 > tuned for [@accettacombatandacademics](https://www.instagram.com/accettacombatandacademics/):
-> VCE and uni tutoring, plus boxing coaching in Templestowe, Melbourne.
+> VCE and uni tutoring, plus boxing coaching in Melbourne.
 >
 > **What this fork changes**
 > - The voice profile lives in the repo at [`.claude/instagram/voice.md`](.claude/instagram/voice.md),

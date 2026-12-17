@@ -3,72 +3,83 @@
 <head>
 <meta charset="utf-8">
 <title>Unit 3/4 summer head start: carousel</title>
+<link rel="stylesheet" href="../../brand/brand.css">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #777; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  body { background: #777; font-family: var(--body); }
   .s { width: 1080px; height: 1350px; position: relative; overflow: hidden;
-       padding: 150px 130px; display: flex; flex-direction: column; justify-content: center;
-       background: #fafaf7; color: #111; margin-bottom: 40px; }
-  .s.dark { background: #111; color: #fff; }
-  .n { position: absolute; top: 70px; right: 130px; font-size: 32px; font-weight: 700; color: #aaa; letter-spacing: 1px; }
-  .h { position: absolute; bottom: 70px; left: 130px; font-size: 32px; color: #888; }
-  .dark .n, .dark .h { color: #777; }
-  .kick { font-size: 36px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: #c0262d; margin-bottom: 40px; }
-  .dark .kick { color: #ffcf3f; }
-  h1 { font-size: 132px; line-height: 1.0; letter-spacing: -3px; font-weight: 800; }
-  h2 { font-size: 84px; line-height: 1.06; letter-spacing: -1.5px; font-weight: 800; margin-bottom: 50px; }
-  .red { color: #c0262d; } .dark .red { color: #ff4a51; } .yel { color: #ffcf3f; }
-  p { font-size: 46px; line-height: 1.3; }
-  p + p { margin-top: 28px; }
-  .sub { font-size: 50px; line-height: 1.25; margin-top: 56px; color: #ccc; }
+       padding: 170px 140px; display: flex; flex-direction: column; justify-content: center;
+       margin-bottom: 40px; }
+  .ink { background: var(--ink); color: var(--cream); }
+  .cr { background: var(--cream); color: var(--ink); }
+  .cr::before, .cr::after { content: ""; position: absolute; border: 3px solid var(--gold-line); pointer-events: none; }
+  .cr::before { inset: 44px; } .cr::after { inset: 58px; }
+  .n { position: absolute; top: 96px; right: 140px; font-size: 32px; font-weight: 600; letter-spacing: 3px; }
+  .h { position: absolute; bottom: 96px; left: 140px; font-size: 32px; font-weight: 500; }
+  .ink .n, .ink .h { color: #8c8578; } .cr .n, .cr .h { color: var(--muted-ink); }
+  .lab { font-size: 34px; font-weight: 700; letter-spacing: 9px; text-transform: uppercase; color: var(--gold); margin-bottom: 34px; }
+  .cr .lab { color: #a8883e; }
+  h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; }
+  h1 { font-size: 196px; line-height: 0.9; letter-spacing: 1px; }
+  h2 { font-size: 128px; line-height: 0.92; letter-spacing: 1px; }
+  .g { color: var(--gold); } .cr .g { color: #a8883e; }
+  .rule { width: 130px; height: 8px; background: var(--gold); margin: 48px 0 52px; }
+  p { font-size: 44px; line-height: 1.38; }
+  .ink p { color: var(--muted); }
+  p + p { margin-top: 26px; }
+  .sub { font-size: 50px; line-height: 1.3; color: var(--cream) !important; font-weight: 500; }
   ul { list-style: none; }
-  li { font-size: 46px; line-height: 1.25; padding: 26px 0 26px 70px; position: relative; border-bottom: 3px solid #e3e3dc; }
+  li { font-size: 44px; line-height: 1.3; padding: 26px 0 26px 66px; position: relative; border-bottom: 2px solid rgba(21,18,15,0.14); font-weight: 500; }
   li:last-child { border-bottom: none; }
-  li::before { content: ""; position: absolute; left: 0; top: 40px; width: 30px; height: 30px; background: #c0262d; border-radius: 50%; }
-  li.yes::before { content: "✓"; background: none; color: #237a35; font-weight: 800; top: 22px; font-size: 52px; width: auto; height: auto; }
-  li.no::before { content: "✗"; background: none; color: #c0262d; font-weight: 800; top: 22px; font-size: 52px; width: auto; height: auto; }
-  .tag { display: inline-block; background: #ffcf3f; color: #111; font-weight: 800; font-size: 52px; padding: 18px 34px; border-radius: 14px; margin-top: 60px; align-self: flex-start; }
-  .big { font-size: 150px; font-weight: 800; letter-spacing: -4px; line-height: 1; }
-  .rows div { font-size: 50px; line-height: 1.2; padding: 30px 0; border-bottom: 3px solid #333; display: flex; justify-content: space-between; gap: 40px; }
+  li::before { content: ""; position: absolute; left: 0; top: 46px; width: 30px; height: 6px; background: #a8883e; }
+  li.yes::before, li.no::before { background: none; width: auto; height: auto; top: 20px; font-size: 50px; font-weight: 700; }
+  li.yes::before { content: "✓"; color: #a8883e; }
+  li.no::before { content: "✗"; color: var(--muted-ink); }
+  li.no { color: var(--muted-ink); }
+  .rows div { font-size: 46px; line-height: 1.2; padding: 30px 0; border-bottom: 2px solid #3a342c; display: flex; justify-content: space-between; gap: 40px; color: var(--muted); }
   .rows div:last-child { border-bottom: none; }
-  .rows b { color: #ffcf3f; }
-  .kw { display: inline-block; border: 6px solid #ffcf3f; color: #ffcf3f; font-size: 120px; font-weight: 800; letter-spacing: 6px; padding: 20px 50px; border-radius: 20px; margin: 30px 0 50px; }
+  .rows b { color: var(--cream); font-weight: 600; }
+  .tag { align-self: flex-start; margin-top: 64px; font-family: var(--display); font-size: 92px; line-height: 1; padding: 26px 40px 18px; border: 4px solid var(--gold); color: var(--gold); }
+  .kw { align-self: flex-start; background: var(--cream); color: var(--ink); font-family: var(--display); font-size: 170px; line-height: 1; letter-spacing: 6px; padding: 34px 56px 20px; border-radius: 22px; margin: 10px 0 56px; }
 </style>
 </head>
 <body>
 
-<section class="s dark" id="s1">
+<section class="s ink" id="s1">
   <div class="n">1/7</div>
-  <div class="kick">Year 12 in 2027</div>
-  <h1>Unit 3 starts in <span class="yel">5&nbsp;weeks.</span></h1>
-  <div class="sub">Here's how to walk in ahead. →</div>
+  <div class="lab">Year 12 in 2027</div>
+  <h1>Unit 3<br>starts in<br><span class="g">5 weeks.</span></h1>
+  <div class="rule"></div>
+  <p class="sub">Here's how to walk in ahead. →</p>
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s" id="s2">
+<section class="s cr" id="s2">
   <div class="n">2/7</div>
-  <div class="kick">The catch</div>
-  <h2>First SACs land in <span class="red">Term&nbsp;1.</span></h2>
+  <div class="lab">The catch</div>
+  <h2>First SACs land in <span class="g">Term 1.</span></h2>
+  <div class="rule"></div>
   <p>Most of Unit 3 builds on Year 11 content people only half-learnt.</p>
   <p>Summer is the only time to fix that without a SAC on top of it.</p>
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s" id="s3">
+<section class="s cr" id="s3">
   <div class="n">3/7</div>
-  <div class="kick">What it is</div>
-  <h2>Summer head start</h2>
+  <div class="lab">What it is</div>
+  <h2>Summer <span class="g">head start</span></h2>
+  <div class="rule"></div>
   <ul>
     <li>Unit 3/4 Chem, Bio, Methods, General Maths, English</li>
     <li>1:1 or small groups</li>
-    <li>In person in Templestowe, or online</li>
+    <li>In person or online</li>
   </ul>
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s" id="s4">
+<section class="s cr" id="s4">
   <div class="n">4/7</div>
-  <div class="kick">What you'll actually do</div>
+  <div class="lab">What you'll actually do</div>
   <ul>
     <li>Fix the Year 11 gaps Unit 3 needs</li>
     <li>Get through the first topic before school does</li>
@@ -77,9 +88,9 @@
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s" id="s5">
+<section class="s cr" id="s5">
   <div class="n">5/7</div>
-  <div class="kick">Who it's for</div>
+  <div class="lab">Who it's for</div>
   <ul>
     <li class="yes">Going into Year 12 in 2027</li>
     <li class="yes">Want SAC 1 to go well, not just "ok"</li>
@@ -88,9 +99,9 @@
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s dark" id="s6">
+<section class="s ink" id="s6">
   <div class="n">6/7</div>
-  <div class="kick">When</div>
+  <div class="lab">When</div>
   <div class="rows">
     <div><span>Starts</span><b>Mon 4 Jan</b></div>
     <div><span>Sessions</span><b>Evenings, 4–7pm</b></div>
@@ -100,12 +111,13 @@
   <div class="h">@accettacombatandacademics</div>
 </section>
 
-<section class="s dark" id="s7">
+<section class="s ink" id="s7">
   <div class="n">7/7</div>
-  <div class="kick">Want in?</div>
+  <div class="lab">Want in?</div>
   <h2>Comment</h2>
-  <div><span class="kw">STUDY</span></div>
-  <p>I'll send you my free VCE command-word sheet, and the head start details if you want them.</p>
+  <div class="rule" style="margin:36px 0 44px"></div>
+  <div class="kw">STUDY</div>
+  <p>I'll send you my <span class="g">free</span> VCE command-word sheet, and the head start details if you want them.</p>
   <div class="h">@accettacombatandacademics</div>
 </section>
 

@@ -14,7 +14,7 @@ back with the placeholder still in it.
 - **Name:** Lou (Louis A)
 - **Handle:** @accettacombatandacademics
 - **What I do, in one sentence:** I coach boxing and tutor VCE and uni science
-  and maths, out of Templestowe, Melbourne. Brains and fists, same coach.
+  and maths, in Melbourne. Brains and fists, same coach.
 - **Who I am talking to:**
   - **Parents of VCE students** in Melbourne's north-east (Templestowe,
     Doncaster, Bulleen, Warrandyte, Eltham). They want a better study score and
@@ -27,7 +27,7 @@ back with the placeholder still in it.
     2:1 with a friend. All ages, beginners welcome.
 - **What I sell:**
   - 1:1 and small-group tutoring, in person or online
-  - 1:1 and 2:1 boxing sessions at Templestowe
+  - 1:1 and 2:1 boxing sessions
   - Session packs (details in DMs, not in posts)
 
 ## What I sound like
@@ -63,6 +63,7 @@ rewrite. These are drafts.
 
 ## Off limits
 
+- **Location:** say "Melbourne" and "in person or online". Never name the suburb in a post.
 - **Topics I do not post about:** other coaches or tutors by name, schools by
   name in a negative way, politics
 - **Clients, numbers or names I cannot say publicly:** no student or client

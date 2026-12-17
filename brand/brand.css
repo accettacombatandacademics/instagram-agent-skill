@@ -1,0 +1,19 @@
+/* Accetta Combat & Academics: brand tokens, taken from the business cards.
+   Use these for every post, carousel, story and printable. */
+@font-face { font-family: "Bebas Neue"; src: url("fonts/BebasNeue-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: "Poppins"; src: url("fonts/Poppins-Bold.ttf"); font-weight: 700; }
+
+:root {
+  --ink: #15120f;        /* card back background */
+  --ink-2: #1e1b17;      /* raised surface on ink */
+  --cream: #ede6d6;      /* card front background, text on ink */
+  --gold: #c2a358;       /* accent words, rules, labels */
+  --gold-line: #c9a24a;  /* double border on the card front */
+  --muted: #c7c1b5;      /* secondary text on ink */
+  --muted-ink: #5a534a;  /* secondary text on cream */
+  --display: "Bebas Neue", Impact, sans-serif;
+  --body: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}

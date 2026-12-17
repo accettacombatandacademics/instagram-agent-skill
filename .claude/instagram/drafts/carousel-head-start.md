@@ -20,7 +20,7 @@ slides, they go in DMs. The finished images are in `lead-magnets/carousel-head-s
 > **Summer head start**
 > Unit 3/4 Chem, Bio, Methods, General Maths, English.
 > 1:1 or small groups.
-> In person in Templestowe or online.
+> In person or online.
 
 **4 / 7: WHAT YOU'LL ACTUALLY DO**
 > - Fix the Year 11 gaps Unit 3 needs
@@ -52,13 +52,13 @@ Linted with `caption.py` (all checks pass):
 
 > Unit 3 starts in 5 weeks and your first SACs come straight after.
 >
-> I'm a VCE tutor in Templestowe, and I'm running a summer head start for Year 12s going into 2027. We fix the Year 11 gaps, get ahead on the first topic, and work on how VCE actually marks your answers.
+> I'm a VCE tutor in Melbourne, and I'm running a summer head start for Year 12s going into 2027. We fix the Year 11 gaps, get ahead on the first topic, and work on how VCE actually marks your answers.
 >
 > Starts Mon 4 Jan, evenings 4–7pm. 1:1 or small groups, in person or online. 20 spots.
 >
 > Comment STUDY and I'll send you my VCE command-word sheet for free, plus the details.
 >
-> #vce #vcechemistry #year12 #melbournetutor #templestowe
+> #vce #vcechemistry #year12 #melbournetutor #vcetutor
 
 ## Story frames (Wed + Fri)
 
