@@ -8,7 +8,7 @@ slides, they go in DMs. The finished images are in `lead-magnets/carousel-head-s
 ---
 
 **1 / 7: COVER**
-> **Unit 3 starts in 5 weeks.**
+> **Unit 3 starts in 6 weeks.**
 > Here's how to walk in ahead.
 
 **2 / 7: THE STAKE**
@@ -50,7 +50,7 @@ Handle `@accettacombatandacademics` small, in the bottom corner of every slide.
 
 Linted with `caption.py` (all checks pass):
 
-> Unit 3 starts in 5 weeks and your first SACs come straight after.
+> Unit 3 starts in 6 weeks and your first SACs come straight after.
 >
 > I'm a VCE tutor in Melbourne, and I'm running a summer head start for Year 12s going into 2027. We fix the Year 11 gaps, get ahead on the first topic, and work on how VCE actually marks your answers.
 >

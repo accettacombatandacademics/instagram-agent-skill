@@ -13,7 +13,8 @@ WEEK OF DEC 21
 MON 21   engage only  (20 min, list below)
 TUE 22   7:00pm   REEL      TEACH    #3  Nobody Tells You   - VCE Chem: you lose marks on wording, not content
                                          (catalyst question, 1 mark vs 3 marks). SCRIPT WRITTEN, see below.
-WED 23   7:30pm   CAROUSEL  OFFER    /ig-promo              - Unit 3/4 summer head start, 20 spots, comment STUDY
+FRI 18   3:15pm   CAROUSEL  OFFER    /ig-promo              - POSTED EARLY: Unit 3/4 summer head start, 20 spots, comment STUDY
+WED 23   stories only: head-start reminder (only post a spot count if it's real) + engage
 THU 24   stories only, Christmas Eve. No feed post. One frame, a "what are you studying over summer?" question box
 FRI 25   -  Christmas
 SAT 26   10:00am  REEL      OPINION  #12 The Objection      - "I'm not fit enough to start boxing." Good. Start anyway.
@@ -93,4 +94,4 @@ Comment STUDY and I'll send it to you. Free.
 
 ## Saturday
 
-Script, cards, caption and BOX DM: `drafts/reel-boxing-day.md`.
+Both boxing Reels (Sat + Sun), final: `drafts/boxing-reels-final.md`.
