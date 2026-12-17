@@ -2,8 +2,8 @@
 
 Unit 3/4 summer head start. 20 spots. Built from the `/ig-promo` shape.
 
-Still needed from Lou: `{{start date}}`, `{{times}}`, and whether it's 1:1, small
-group or both. No prices on the slides, they go in DMs.
+Starts Mon 4 Jan 2027, evenings 4–7pm, 1:1 or small groups. No prices on the
+slides, they go in DMs. The finished images are in `lead-magnets/carousel-head-start/`.
 
 ---
 
@@ -14,12 +14,13 @@ group or both. No prices on the slides, they go in DMs.
 **2 / 7: THE STAKE**
 > First SACs land in Term 1.
 > Most of Unit 3 builds on Year 11 content people only half-learnt.
+> Summer is the only time to fix that without a SAC on top of it.
 
 **3 / 7: WHAT IT IS**
 > **Summer head start**
 > Unit 3/4 Chem, Bio, Methods, General Maths, English.
+> 1:1 or small groups.
 > In person in Templestowe or online.
-> Starts {{start date}}.
 
 **4 / 7: WHAT YOU'LL ACTUALLY DO**
 > - Fix the Year 11 gaps Unit 3 needs
@@ -32,7 +33,9 @@ group or both. No prices on the slides, they go in DMs.
 > ✗ Not a cram course. It's a few hours a week.
 
 **6 / 7: TIMES**
-> {{times, as a short list: Mon 4:30, Thu 1:00 …}}
+> Starts Mon 4 Jan
+> Evenings, 4–7pm
+> 1:1 or small group
 > **20 spots. That's it.**
 
 **7 / 7: CTA**
@@ -51,7 +54,7 @@ Linted with `caption.py` (all checks pass):
 >
 > I'm a VCE tutor in Templestowe, and I'm running a summer head start for Year 12s going into 2027. We fix the Year 11 gaps, get ahead on the first topic, and work on how VCE actually marks your answers.
 >
-> 20 spots, in person or online.
+> Starts Mon 4 Jan, evenings 4–7pm. 1:1 or small groups, in person or online. 20 spots.
 >
 > Comment STUDY and I'll send you my VCE command-word sheet for free, plus the details.
 >

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unit 3/4 summer head start: carousel</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #777; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden;
+       padding: 150px 130px; display: flex; flex-direction: column; justify-content: center;
+       background: #fafaf7; color: #111; margin-bottom: 40px; }
+  .s.dark { background: #111; color: #fff; }
+  .n { position: absolute; top: 70px; right: 130px; font-size: 32px; font-weight: 700; color: #aaa; letter-spacing: 1px; }
+  .h { position: absolute; bottom: 70px; left: 130px; font-size: 32px; color: #888; }
+  .dark .n, .dark .h { color: #777; }
+  .kick { font-size: 36px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: #c0262d; margin-bottom: 40px; }
+  .dark .kick { color: #ffcf3f; }
+  h1 { font-size: 132px; line-height: 1.0; letter-spacing: -3px; font-weight: 800; }
+  h2 { font-size: 84px; line-height: 1.06; letter-spacing: -1.5px; font-weight: 800; margin-bottom: 50px; }
+  .red { color: #c0262d; } .dark .red { color: #ff4a51; } .yel { color: #ffcf3f; }
+  p { font-size: 46px; line-height: 1.3; }
+  p + p { margin-top: 28px; }
+  .sub { font-size: 50px; line-height: 1.25; margin-top: 56px; color: #ccc; }
+  ul { list-style: none; }
+  li { font-size: 46px; line-height: 1.25; padding: 26px 0 26px 70px; position: relative; border-bottom: 3px solid #e3e3dc; }
+  li:last-child { border-bottom: none; }
+  li::before { content: ""; position: absolute; left: 0; top: 40px; width: 30px; height: 30px; background: #c0262d; border-radius: 50%; }
+  li.yes::before { content: "✓"; background: none; color: #237a35; font-weight: 800; top: 22px; font-size: 52px; width: auto; height: auto; }
+  li.no::before { content: "✗"; background: none; color: #c0262d; font-weight: 800; top: 22px; font-size: 52px; width: auto; height: auto; }
+  .tag { display: inline-block; background: #ffcf3f; color: #111; font-weight: 800; font-size: 52px; padding: 18px 34px; border-radius: 14px; margin-top: 60px; align-self: flex-start; }
+  .big { font-size: 150px; font-weight: 800; letter-spacing: -4px; line-height: 1; }
+  .rows div { font-size: 50px; line-height: 1.2; padding: 30px 0; border-bottom: 3px solid #333; display: flex; justify-content: space-between; gap: 40px; }
+  .rows div:last-child { border-bottom: none; }
+  .rows b { color: #ffcf3f; }
+  .kw { display: inline-block; border: 6px solid #ffcf3f; color: #ffcf3f; font-size: 120px; font-weight: 800; letter-spacing: 6px; padding: 20px 50px; border-radius: 20px; margin: 30px 0 50px; }
+</style>
+</head>
+<body>
+
+<section class="s dark" id="s1">
+  <div class="n">1/7</div>
+  <div class="kick">Year 12 in 2027</div>
+  <h1>Unit 3 starts in <span class="yel">5&nbsp;weeks.</span></h1>
+  <div class="sub">Here's how to walk in ahead. →</div>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s" id="s2">
+  <div class="n">2/7</div>
+  <div class="kick">The catch</div>
+  <h2>First SACs land in <span class="red">Term&nbsp;1.</span></h2>
+  <p>Most of Unit 3 builds on Year 11 content people only half-learnt.</p>
+  <p>Summer is the only time to fix that without a SAC on top of it.</p>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s" id="s3">
+  <div class="n">3/7</div>
+  <div class="kick">What it is</div>
+  <h2>Summer head start</h2>
+  <ul>
+    <li>Unit 3/4 Chem, Bio, Methods, General Maths, English</li>
+    <li>1:1 or small groups</li>
+    <li>In person in Templestowe, or online</li>
+  </ul>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s" id="s4">
+  <div class="n">4/7</div>
+  <div class="kick">What you'll actually do</div>
+  <ul>
+    <li>Fix the Year 11 gaps Unit 3 needs</li>
+    <li>Get through the first topic before school does</li>
+    <li>Learn how VCE marks answers, not just the content</li>
+  </ul>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s" id="s5">
+  <div class="n">5/7</div>
+  <div class="kick">Who it's for</div>
+  <ul>
+    <li class="yes">Going into Year 12 in 2027</li>
+    <li class="yes">Want SAC 1 to go well, not just "ok"</li>
+    <li class="no">Not a cram course. It's a few hours a week.</li>
+  </ul>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s dark" id="s6">
+  <div class="n">6/7</div>
+  <div class="kick">When</div>
+  <div class="rows">
+    <div><span>Starts</span><b>Mon 4 Jan</b></div>
+    <div><span>Sessions</span><b>Evenings, 4–7pm</b></div>
+    <div><span>Format</span><b>1:1 or small group</b></div>
+  </div>
+  <div class="tag">20 spots. That's it.</div>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s dark" id="s7">
+  <div class="n">7/7</div>
+  <div class="kick">Want in?</div>
+  <h2>Comment</h2>
+  <div><span class="kw">STUDY</span></div>
+  <p>I'll send you my free VCE command-word sheet, and the head start details if you want them.</p>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+</body>
+</html>

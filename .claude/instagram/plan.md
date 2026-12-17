@@ -35,7 +35,7 @@ two of the same type back to back.
 
 ## Placeholders Lou needs to fill before Wednesday
 
-- ~~Spot count~~ 20 spots. Still need: start date, times, and 1:1, group or both
+- ~~Spot count, dates, times~~ 20 spots, starts Mon 4 Jan, evenings 4–7pm, 1:1 or small groups. Slides in `lead-magnets/carousel-head-start/`
 - Carousel copy: `drafts/carousel-head-start.md`. DMs: `drafts/dm-study-keyword.md`
 - ~~What the `STUDY` keyword sends~~ Done: `lead-magnets/vce-command-words.pdf`.
   Have it saved on your phone to send in DMs.

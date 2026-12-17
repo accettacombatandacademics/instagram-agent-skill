@@ -39,7 +39,7 @@ message. Ask first.
 > I'm running a summer head start for Unit 3/4. 20 spots.
 > Want the times?
 
-If they say yes, send the times, the price and the booking link:
+If they say yes: it starts Mon 4 Jan, evenings 4–7pm, 1:1 or small group. Send that, the price and the booking link:
 https://calendly.com/louis-accetta. If they're a student under 18, send the
 booking to a parent, the same way you invoice.
 
@@ -56,7 +56,7 @@ Two follow-ups, then stop.
 
 **+10 days:** close the loop, and mean it.
 
-> Last one from me. The head start kicks off on {{start date}} and there are {{spots left}} spots left.
+> Last one from me. The head start kicks off Mon 4 Jan and there are {{spots left}} spots left.
 > If now's not the time, all good. The sheet's yours either way. Good luck with Unit 3/4!
 
 Only send the spots-left number if it's real. If you haven't counted, cut that
