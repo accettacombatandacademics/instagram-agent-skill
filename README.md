@@ -1,4 +1,23 @@
-# The Instagram agent skill
+# The Instagram agent skill: Accetta Combat & Academics edition
+
+> A fork of [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill),
+> tuned for [@accettacombatandacademics](https://www.instagram.com/accettacombatandacademics/):
+> VCE and uni tutoring, plus boxing coaching in Templestowe, Melbourne.
+>
+> **What this fork changes**
+> - The voice profile lives in the repo at [`.claude/instagram/voice.md`](.claude/instagram/voice.md),
+>   and every skill reads `.claude/instagram/` in the project instead of `~/.claude/instagram/`.
+> - The skills are linked into `.claude/skills/`, so `/ig-*` works in any Claude Code
+>   session opened in this repo with no install step.
+> - [`skills/ig-reel/niche-accetta.md`](skills/ig-reel/niche-accetta.md): a scored bank of
+>   tutoring and boxing hooks.
+> - A 14th skill, [`/ig-promo`](skills/ig-promo/SKILL.md): term enrolments, holiday programs
+>   and exam-season pushes, timed to the VCE calendar.
+> - `CLAUDE.md` tells Claude to load the voice profile before any `/ig-*` work.
+>
+> Everything below this box is the original README, with the install links pointed at this fork.
+> This repo is public: keep client names, prices and personal details out of it.
+
 
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
@@ -22,7 +41,7 @@ see it.
 Paste this into Claude:
 
 ```
-https://github.com/Jakeschincariol/instagram-agent-skill
+https://github.com/accettacombatandacademics/instagram-agent-skill
 
 Install this skill, then confirm /ig-reel works.
 ```
@@ -30,14 +49,14 @@ Install this skill, then confirm /ig-reel works.
 Or do it yourself, in Claude Code:
 
 ```bash
-git clone https://github.com/Jakeschincariol/instagram-agent-skill.git
+git clone https://github.com/accettacombatandacademics/instagram-agent-skill.git
 cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/
 ```
 
 Or as a plugin:
 
 ```
-/plugin marketplace add Jakeschincariol/instagram-agent-skill
+/plugin marketplace add accettacombatandacademics/instagram-agent-skill
 /plugin install instagram-agent
 ```
 
@@ -68,6 +87,7 @@ out loud.
 | `/ig-reply` | The thread under your own post. Sorts into keyword / lead / substance / question / support / noise, then writes in that order. |
 | `/ig-dm` | The keyword delivery, the first message, the collab pitch, and the two follow-ups. Two. |
 | `/ig-repurpose` | One video, podcast or newsletter into a week of reels and carousels that each stand alone. |
+| `/ig-promo` | *(this fork)* Term enrolments, holiday programs, exam-season pushes and timetable posts, timed to the VCE year. |
 | `/ig-audit` | Post-mortem on what you already posted. Ranks by outlier multiple and sends per reach, not views. |
 
 ## The five tools that actually run
@@ -328,7 +348,7 @@ templates/voice.md                 your voice profile. Fill this in first.
 
 ## Credit
 
-Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai).
+Original pack made by Jake Schincariol, [opusjake.ai](https://opusjake.ai).
 
 Sibling repo, same idea for a different platform:
 [linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill).
