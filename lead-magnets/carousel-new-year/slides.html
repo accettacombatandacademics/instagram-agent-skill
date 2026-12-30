@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>1 Round, 1 Question: January challenge carousel</title>
+<link rel="stylesheet" href="../../brand/brand.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #777; font-family: var(--body); }
+  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden;
+       padding: 170px 140px; display: flex; flex-direction: column; justify-content: center; margin-bottom: 40px; }
+  .ink { background: var(--ink); color: var(--cream); }
+  .cr { background: var(--cream); color: var(--ink); }
+  .cr::before, .cr::after { content: ""; position: absolute; border: 3px solid var(--gold-line); pointer-events: none; }
+  .cr::before { inset: 44px; } .cr::after { inset: 58px; }
+  .n { position: absolute; top: 96px; right: 140px; font-size: 32px; font-weight: 600; letter-spacing: 3px; }
+  .h { position: absolute; bottom: 96px; left: 140px; font-size: 32px; font-weight: 500; }
+  .ink .n, .ink .h { color: #8c8578; } .cr .n, .cr .h { color: var(--muted-ink); }
+  .lab { font-size: 34px; font-weight: 700; letter-spacing: 9px; text-transform: uppercase; color: var(--gold); margin-bottom: 34px; }
+  .cr .lab { color: #a8883e; }
+  h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; }
+  h1 { font-size: 200px; line-height: 0.9; letter-spacing: 1px; }
+  h2 { font-size: 124px; line-height: 0.92; letter-spacing: 1px; }
+  .g { color: var(--gold); } .cr .g { color: #a8883e; }
+  .rule { width: 130px; height: 8px; background: var(--gold); margin: 46px 0 50px; flex-shrink: 0; }
+  p { font-size: 44px; line-height: 1.38; }
+  .ink p { color: var(--muted); }
+  p + p { margin-top: 26px; }
+  .sub { font-size: 50px; line-height: 1.3; color: var(--cream) !important; font-weight: 500; }
+  ul { list-style: none; }
+  li { font-size: 44px; line-height: 1.3; padding: 24px 0 24px 66px; position: relative; border-bottom: 2px solid rgba(21,18,15,0.14); font-weight: 500; }
+  li:last-child { border-bottom: none; }
+  li::before { content: ""; position: absolute; left: 0; top: 44px; width: 30px; height: 6px; background: #a8883e; }
+  li b { font-weight: 700; }
+  .note { margin-top: 40px; font-size: 38px; color: var(--muted-ink); }
+  .tight { padding-top: 140px; padding-bottom: 190px; }
+  .tight li { padding: 18px 0 18px 66px; font-size: 42px; }
+  .tight li::before { top: 38px; }
+  .tight .note { margin-top: 26px; font-size: 36px; }
+  .logo { position: absolute; right: 120px; bottom: 70px; height: 190px; }
+  /* tracker */
+  .tr { padding: 110px 110px 150px; justify-content: flex-start; }
+  .tr .lab { margin: 0 0 14px; }
+  .tr h2 { font-size: 104px; margin-bottom: 18px; }
+  .tr .key { font-size: 32px; color: var(--muted-ink); margin-bottom: 30px; }
+  .tr .key i { font-style: normal; font-weight: 700; color: #a8883e; }
+  .dow, .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .dow div { font-size: 26px; font-weight: 700; letter-spacing: 3px; text-align: center; color: var(--muted-ink); margin-bottom: 10px; }
+  .c { height: 118px; border: 2px solid rgba(21,18,15,0.28); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; justify-content: space-between; background: rgba(255,255,255,0.35); }
+  .c.e { border: none; background: none; }
+  .c b { font-family: var(--display); font-weight: 400; font-size: 40px; line-height: 1; }
+  .c span { display: flex; gap: 8px; }
+  .c i { font-style: normal; width: 38px; height: 38px; border: 2px solid #a8883e; border-radius: 50%; font-size: 20px; font-weight: 700; color: #a8883e; display: flex; align-items: center; justify-content: center; }
+  .tr .shot { margin-top: 24px; font-size: 34px; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<section class="s ink" id="s1">
+  <div class="n">1/7</div>
+  <div class="lab">The January challenge</div>
+  <h1>1 round.<br><span class="g">1 question.</span></h1>
+  <div class="rule"></div>
+  <p class="sub">Every day in January.<br>10 minutes. Swipe →</p>
+  <img class="logo" src="../../brand/logo/logo-cream.png" alt="Accetta Combat &amp; Academics logo">
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s cr" id="s2">
+  <div class="n">2/7</div>
+  <div class="lab">The problem</div>
+  <h2>Big resolutions <span class="g">don't stick.</span></h2>
+  <div class="rule"></div>
+  <p>"Get fit" and "study more" are too big to start on a tired Tuesday.</p>
+  <p>So make them small enough that you can't talk yourself out of them.</p>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s cr" id="s3">
+  <div class="n">3/7</div>
+  <div class="lab">The challenge</div>
+  <h2>Every day <span class="g">in January</span></h2>
+  <div class="rule"></div>
+  <ul>
+    <li><b>1 round:</b> 3 minutes of shadowboxing</li>
+    <li><b>1 question:</b> one exam-style question, answered properly</li>
+    <li>Tick both off. That's the whole day.</li>
+  </ul>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s cr" id="s4">
+  <div class="n">4/7</div>
+  <div class="lab">The round</div>
+  <h2>3 minutes. <span class="g">No gym.</span></h2>
+  <div class="rule"></div>
+  <ul>
+    <li>Stance, hands up by your cheeks</li>
+    <li>Jab, cross, jab-cross</li>
+    <li>Keep your feet moving</li>
+    <li>Right hand stays up on every jab</li>
+  </ul>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s cr tight" id="s5">
+  <div class="n">5/7</div>
+  <div class="lab">The question</div>
+  <h2>1 question. <span class="g">Marked.</span></h2>
+  <div class="rule"></div>
+  <ul>
+    <li>Pick one from a past exam or your textbook</li>
+    <li>Underline the command word first</li>
+    <li>Answer it like it's being marked, then check the solution</li>
+  </ul>
+  <p class="note">Not studying? Learn one new thing a day instead.</p>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s cr tr" id="s6">
+  <div class="n">6/7</div>
+  <div class="lab">Your tracker</div>
+  <h2>January <span class="g">2027</span></h2>
+  <div class="key"><i>R</i> = round done &nbsp;·&nbsp; <i>Q</i> = question done</div>
+  <div class="dow"><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div>SAT</div><div>SUN</div></div>
+  <div class="grid">
+<div class="c e"></div>
+<div class="c e"></div>
+<div class="c e"></div>
+<div class="c e"></div>
+<div class="c"><b>1</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>2</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>3</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>4</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>5</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>6</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>7</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>8</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>9</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>10</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>11</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>12</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>13</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>14</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>15</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>16</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>17</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>18</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>19</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>20</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>21</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>22</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>23</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>24</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>25</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>26</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>27</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>28</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>29</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>30</b><span><i>R</i><i>Q</i></span></div>
+<div class="c"><b>31</b><span><i>R</i><i>Q</i></span></div>
+  </div>
+  <div class="shot">Screenshot this and tick it off in your photos app.</div>
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+<section class="s ink" id="s7">
+  <div class="n">7/7</div>
+  <div class="lab">Don't do it alone</div>
+  <h2>Send this to your <span class="g">study</span> or <span class="g">training</span> buddy.</h2>
+  <div class="rule"></div>
+  <p>Do it together. Hold each other to it. Save this post so the tracker's here when you need it.</p>
+  <img class="logo" src="../../brand/logo/logo-cream.png" alt="Accetta Combat &amp; Academics logo">
+  <div class="h">@accettacombatandacademics</div>
+</section>
+
+</body>
+</html>
